@@ -1,0 +1,7 @@
+{
+  "train_traces": 578,
+  "val_traces": 104,
+  "val_accuracy_pct": 51.92,
+  "val_auroc_pct": 59.17,
+  "train_time_min": 6.76
+}

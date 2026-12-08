@@ -1,0 +1,13 @@
+Method,Stage,Accuracy (%),95% Bootstrap CI,ci_low,ci_high,Avg Tokens / Query
+Base (Zero-Shot Greedy),Stage 1: Post-Training,62.8,"[56.8, 68.8]",56.8,68.8,263.66
+SFT (QLoRA r=16),Stage 1: Post-Training,49.2,"[43.2, 55.6]",43.2,55.6,122.42
+DPO (beta=0.1),Stage 2: Alignment,48.4,"[42.4, 54.8]",42.4,54.8,108.74
+"SimPO (beta=2.0, gamma=0.5)",Stage 2: Alignment,42.4,"[36.4, 48.4]",36.4,48.4,151.53
+Base + Majority@8,Stage 3: Test-Time Compute,69.6,"[64.0, 75.2]",64.0,75.2,1881.3
+Base + Weighted-Maj@8,Stage 3: Test-Time Compute,67.2,"[61.2, 72.8]",61.2,72.8,1881.3
+Base + Best-of-8 (Verifier),Stage 3: Test-Time Compute,46.0,"[40.0, 52.4]",40.0,52.4,1881.3
+Base Pass@8 (Oracle),Stage 3: Oracle Bound,85.6,"[81.2, 90.0]",81.2,90.0,1881.3
+DPO + Majority@8,Stage 3: Test-Time Compute,62.8,"[56.8, 68.8]",56.8,68.8,892.64
+DPO + Weighted-Maj@8,Stage 3: Test-Time Compute,61.2,"[55.2, 67.2]",55.2,67.2,892.64
+DPO + Best-of-8 (Verifier),Stage 3: Test-Time Compute,46.0,"[40.0, 52.4]",40.0,52.4,892.64
+DPO Pass@8 (Oracle),Stage 3: Oracle Bound,80.4,"[75.2, 85.2]",75.2,85.2,892.64

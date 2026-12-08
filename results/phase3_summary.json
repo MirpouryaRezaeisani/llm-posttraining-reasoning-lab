@@ -1,0 +1,130 @@
+{
+  "base_scaling": {
+    "greedy_pass1": {
+      "accuracy_pct": 62.8,
+      "avg_tokens_per_query": 263.7
+    },
+    "pass_at_k": {
+      "k=1": {
+        "accuracy_pct": 53.2,
+        "avg_tokens": 236.7
+      },
+      "k=2": {
+        "accuracy_pct": 66.8,
+        "avg_tokens": 473.7
+      },
+      "k=4": {
+        "accuracy_pct": 78.4,
+        "avg_tokens": 945.8
+      },
+      "k=8": {
+        "accuracy_pct": 85.6,
+        "avg_tokens": 1881.3
+      }
+    },
+    "majority_at_k": {
+      "k=1": {
+        "accuracy_pct": 53.2,
+        "avg_tokens": 236.7
+      },
+      "k=2": {
+        "accuracy_pct": 53.2,
+        "avg_tokens": 473.7
+      },
+      "k=4": {
+        "accuracy_pct": 62.0,
+        "avg_tokens": 945.8
+      },
+      "k=8": {
+        "accuracy_pct": 69.6,
+        "avg_tokens": 1881.3
+      }
+    },
+    "best_of_k": {
+      "k=1": {
+        "accuracy_pct": 53.2,
+        "avg_tokens": 236.7
+      },
+      "k=2": {
+        "accuracy_pct": 53.6,
+        "avg_tokens": 473.7
+      },
+      "k=4": {
+        "accuracy_pct": 50.0,
+        "avg_tokens": 945.8
+      },
+      "k=8": {
+        "accuracy_pct": 46.0,
+        "avg_tokens": 1881.3
+      }
+    },
+    "weighted_majority_at_8": {
+      "accuracy_pct": 67.2,
+      "avg_tokens": 1881.3
+    }
+  },
+  "dpo_scaling": {
+    "greedy_pass1": {
+      "accuracy_pct": 48.4,
+      "avg_tokens_per_query": 108.7
+    },
+    "pass_at_k": {
+      "k=1": {
+        "accuracy_pct": 43.2,
+        "avg_tokens": 111.0
+      },
+      "k=2": {
+        "accuracy_pct": 57.2,
+        "avg_tokens": 225.2
+      },
+      "k=4": {
+        "accuracy_pct": 69.6,
+        "avg_tokens": 446.6
+      },
+      "k=8": {
+        "accuracy_pct": 80.4,
+        "avg_tokens": 892.6
+      }
+    },
+    "majority_at_k": {
+      "k=1": {
+        "accuracy_pct": 43.2,
+        "avg_tokens": 111.0
+      },
+      "k=2": {
+        "accuracy_pct": 43.2,
+        "avg_tokens": 225.2
+      },
+      "k=4": {
+        "accuracy_pct": 53.2,
+        "avg_tokens": 446.6
+      },
+      "k=8": {
+        "accuracy_pct": 62.8,
+        "avg_tokens": 892.6
+      }
+    },
+    "best_of_k": {
+      "k=1": {
+        "accuracy_pct": 43.2,
+        "avg_tokens": 111.0
+      },
+      "k=2": {
+        "accuracy_pct": 46.4,
+        "avg_tokens": 225.2
+      },
+      "k=4": {
+        "accuracy_pct": 47.2,
+        "avg_tokens": 446.6
+      },
+      "k=8": {
+        "accuracy_pct": 46.0,
+        "avg_tokens": 892.6
+      }
+    },
+    "weighted_majority_at_8": {
+      "accuracy_pct": 61.2,
+      "avg_tokens": 892.6
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "mcnemar_tests": {
+    "Base_Greedy_vs_SFT": {
+      "a_only_correct": 55,
+      "b_only_correct": 21,
+      "discordant_pairs": 76,
+      "p_value": 0.000121,
+      "significant_0_05": true
+    },
+    "SFT_vs_DPO_Greedy": {
+      "a_only_correct": 32,
+      "b_only_correct": 30,
+      "discordant_pairs": 62,
+      "p_value": 0.899076,
+      "significant_0_05": false
+    },
+    "DPO_Greedy_vs_SimPO_Greedy": {
+      "a_only_correct": 41,
+      "b_only_correct": 26,
+      "discordant_pairs": 67,
+      "p_value": 0.086437,
+      "significant_0_05": false
+    },
+    "Base_Greedy_vs_Base_Majority8": {
+      "a_only_correct": 14,
+      "b_only_correct": 31,
+      "discordant_pairs": 45,
+      "p_value": 0.016094,
+      "significant_0_05": true
+    },
+    "DPO_Greedy_vs_DPO_Majority8": {
+      "a_only_correct": 12,
+      "b_only_correct": 48,
+      "discordant_pairs": 60,
+      "p_value": 3e-06,
+      "significant_0_05": true
+    },
+    "Base_Majority8_vs_Base_BestOf8": {
+      "a_only_correct": 62,
+      "b_only_correct": 3,
+      "discordant_pairs": 65,
+      "p_value": 0.0,
+      "significant_0_05": true
+    },
+    "Base_Greedy_vs_DPO_Majority8": {
+      "a_only_correct": 34,
+      "b_only_correct": 34,
+      "discordant_pairs": 68,
+      "p_value": 1.0,
+      "significant_0_05": false
+    }
+  },
+  "summary_rows": [
+    {
+      "Method": "Base (Zero-Shot Greedy)",
+      "Stage": "Stage 1: Post-Training",
+      "Accuracy (%)": 62.8,
+      "95% Bootstrap CI": "[56.8, 68.8]",
+      "ci_low": 56.8,
+      "ci_high": 68.8,
+      "Avg Tokens / Query": 263.66
+    },
+    {
+      "Method": "SFT (QLoRA r=16)",
+      "Stage": "Stage 1: Post-Training",
+      "Accuracy (%)": 49.2,
+      "95% Bootstrap CI": "[43.2, 55.6]",
+      "ci_low": 43.2,
+      "ci_high": 55.6,
+      "Avg Tokens / Query": 122.42
+    },
+    {
+      "Method": "DPO (beta=0.1)",
+      "Stage": "Stage 2: Alignment",
+      "Accuracy (%)": 48.4,
+      "95% Bootstrap CI": "[42.4, 54.8]",
+      "ci_low": 42.4,
+      "ci_high": 54.8,
+      "Avg Tokens / Query": 108.74
+    },
+    {
+      "Method": "SimPO (beta=2.0, gamma=0.5)",
+      "Stage": "Stage 2: Alignment",
+      "Accuracy (%)": 42.4,
+      "95% Bootstrap CI": "[36.4, 48.4]",
+      "ci_low": 36.4,
+      "ci_high": 48.4,
+      "Avg Tokens / Query": 151.53
+    },
+    {
+      "Method": "Base + Majority@8",
+      "Stage": "Stage 3: Test-Time Compute",
+      "Accuracy (%)": 69.6,
+      "95% Bootstrap CI": "[64.0, 75.2]",
+      "ci_low": 64.0,
+      "ci_high": 75.2,
+      "Avg Tokens / Query": 1881.3
+    },
+    {
+      "Method": "Base + Weighted-Maj@8",
+      "Stage": "Stage 3: Test-Time Compute",
+      "Accuracy (%)": 67.2,
+      "95% Bootstrap CI": "[61.2, 72.8]",
+      "ci_low": 61.2,
+      "ci_high": 72.8,
+      "Avg Tokens / Query": 1881.3
+    },
+    {
+      "Method": "Base + Best-of-8 (Verifier)",
+      "Stage": "Stage 3: Test-Time Compute",
+      "Accuracy (%)": 46.0,
+      "95% Bootstrap CI": "[40.0, 52.4]",
+      "ci_low": 40.0,
+      "ci_high": 52.4,
+      "Avg Tokens / Query": 1881.3
+    },
+    {
+      "Method": "Base Pass@8 (Oracle)",
+      "Stage": "Stage 3: Oracle Bound",
+      "Accuracy (%)": 85.6,
+      "95% Bootstrap CI": "[81.2, 90.0]",
+      "ci_low": 81.2,
+      "ci_high": 90.0,
+      "Avg Tokens / Query": 1881.3
+    },
+    {
+      "Method": "DPO + Majority@8",
+      "Stage": "Stage 3: Test-Time Compute",
+      "Accuracy (%)": 62.8,
+      "95% Bootstrap CI": "[56.8, 68.8]",
+      "ci_low": 56.8,
+      "ci_high": 68.8,
+      "Avg Tokens / Query": 892.64
+    },
+    {
+      "Method": "DPO + Weighted-Maj@8",
+      "Stage": "Stage 3: Test-Time Compute",
+      "Accuracy (%)": 61.2,
+      "95% Bootstrap CI": "[55.2, 67.2]",
+      "ci_low": 55.2,
+      "ci_high": 67.2,
+      "Avg Tokens / Query": 892.64
+    },
+    {
+      "Method": "DPO + Best-of-8 (Verifier)",
+      "Stage": "Stage 3: Test-Time Compute",
+      "Accuracy (%)": 46.0,
+      "95% Bootstrap CI": "[40.0, 52.4]",
+      "ci_low": 40.0,
+      "ci_high": 52.4,
+      "Avg Tokens / Query": 892.64
+    },
+    {
+      "Method": "DPO Pass@8 (Oracle)",
+      "Stage": "Stage 3: Oracle Bound",
+      "Accuracy (%)": 80.4,
+      "95% Bootstrap CI": "[75.2, 85.2]",
+      "ci_low": 75.2,
+      "ci_high": 85.2,
+      "Avg Tokens / Query": 892.64
+    }
+  ]
+}

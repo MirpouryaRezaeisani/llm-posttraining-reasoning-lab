@@ -1,0 +1,54 @@
+seed: 42
+model_name: "Qwen/Qwen2.5-1.5B-Instruct"
+
+data:
+  dataset_name: "openai/gsm8k"
+  dataset_config: "main"
+  sft_train_size: 3000
+  pref_pool_size: 600
+  eval_test_size: 250
+
+sft:
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lr: 2.0e-4
+  epochs: 1
+  batch_size: 2
+  grad_accum: 8
+  max_seq_len: 512
+
+preference:
+  num_samples_per_prompt: 4
+  sample_temp: 0.8
+  sample_max_tokens: 384
+  gen_batch_size: 8
+  epochs: 2
+  batch_size: 2
+  grad_accum: 4
+  lr: 5.0e-5
+  max_seq_len: 512
+  dpo_beta: 0.1
+  simpo_beta: 2.0
+  simpo_gamma: 0.5
+
+verifier:
+  lora_r: 8
+  lora_alpha: 16
+  lr: 1.0e-4
+  epochs: 3
+  batch_size: 4
+  grad_accum: 4
+  max_seq_len: 512
+
+test_time:
+  num_samples: 8
+  temperature: 0.7
+  top_p: 0.95
+  max_new_tokens: 384
+  gen_batch_size: 8
+  score_batch_size: 16
+
+eval:
+  max_new_tokens: 512
+  batch_size: 16

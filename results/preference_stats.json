@@ -1,0 +1,6 @@
+{
+  "pool_size": 600,
+  "valid_pairs": 341,
+  "avg_chosen_tokens": 114.8,
+  "avg_rejected_tokens": 122.3
+}

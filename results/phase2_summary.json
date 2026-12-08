@@ -1,0 +1,41 @@
+{
+  "base": {
+    "accuracy_pct": 62.8,
+    "correct": 157,
+    "total": 250,
+    "avg_gen_tokens": 263.7,
+    "eval_time_sec": 1236.4
+  },
+  "sft": {
+    "accuracy_pct": 49.2,
+    "correct": 123,
+    "total": 250,
+    "avg_gen_tokens": 122.4,
+    "eval_time_sec": 947.1,
+    "train_time_min": 18.47,
+    "peak_vram_gb": 4.02,
+    "final_train_loss": 0.3775
+  },
+  "dpo": {
+    "accuracy_pct": 48.4,
+    "correct": 121,
+    "total": 250,
+    "avg_gen_tokens": 108.7,
+    "eval_time_sec": 566.1,
+    "train_time_min": 5.4,
+    "peak_vram_gb": 12.72,
+    "final_pref_loss": 0.3501,
+    "final_reward_acc_pct": 90.0
+  },
+  "simpo": {
+    "accuracy_pct": 42.4,
+    "correct": 106,
+    "total": 250,
+    "avg_gen_tokens": 151.5,
+    "eval_time_sec": 918.4,
+    "train_time_min": 5.27,
+    "peak_vram_gb": 13.31,
+    "final_pref_loss": 0.846,
+    "final_reward_acc_pct": 35.0
+  }
+}
